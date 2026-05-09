@@ -2,10 +2,6 @@
 
 A hands-on tutorial notebook that builds a **Vectorless RAG** pipeline over `spotify.pdf` using [PageIndex](https://pageindex.ai) — no embeddings, no vector DB, just an LLM reasoning over a document tree.
 
-> 👨‍🏫 **By Thiru**
-> 📺 YouTube: [AI with Thiru](https://www.youtube.com/@aiwiththiru)
-> 📸 Instagram: [@ai_with_thiru](https://instagram.com/ai_with_thiru)
-
 ---
 
 ## 🧠 What's Inside
@@ -89,12 +85,3 @@ Select the **Python (vectorless)** kernel and run the cells top to bottom.
 
 ---
 
-## 🙌 Liked the Tutorial?
-
-If this repo helped you, the best way to support is:
-
-- 📺 **Subscribe** → [AI with Thiru](https://www.youtube.com/@aiwiththiru)
-- 📸 **Follow** → [@ai_with_thiru](https://instagram.com/ai_with_thiru)
-- ⭐ **Star this repo** and drop a comment with the PDF you want broken down next!
-
-— *Thiru* 🚀
